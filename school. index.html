@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h1>Dashboard</h1>
+    <ul>
+      <li><a href="#">Register</a></li>
+      <li><a href="#">Finance</a></li>
+      <li><a href="#">Examination</a></li>
+      <li><a href="#">Logout</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="navbar">
+      <h1>School Management System</h1>
+    </div>
+
+    <div class="form-section">
+      <h2>Registration Form</h2>
+      <form id="register">
+        <input type="text" id="sid" placeholder="Enter Your ID">
+        <input type="text" id="name" placeholder="Enter Your name">
+        <input type="text" id="fc" placeholder="Enter Your facult">
+        <input type="text" id="dep" placeholder="Enter Your department">
+        <input type="text" id="sem" placeholder="Enter Your Semester">
+        <input type="text" id="shift" placeholder="Enter Your shift">
+        <input type="text" id="Tell" placeholder="Enter Your Tell">
+        <input type="text" id="Adress" placeholder="Enter Your adress">
+        <button type="button" id="btn">Save</button>
+      </form>
+
+      <table id="dsp">
+        <thead>
+          <tr>
+            <th>SID</th>
+            <th>Name</th>
+            <th>Facult</th>
+            <th>Department</th>
+            <th>Semester</th>
+            <th>Shift</th>
+            <th>Tell</th>
+            <th>adress</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="Test.js"></script>
+</body>
+</html>
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #2c3e50;
+    color: white;
+    height: 200vh;
+    padding: 20px;
+}
+
+.sidebar h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #1abc9c;
+}
+
+.main {
+    flex: 1;
+    background-color: #ecf0f1;
+}
+
+.navbar {
+    background-color: #34495e;
+    color: white;
+    padding: 10px 20px;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-section h2 {
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    max-width: 700px;
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+input {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    grid-column: span 2;
+    padding: 12px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #2980b9;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+JS CODE 
+document.getElementById("btn").onclick = () => {
+
+  let id = document.getElementById("sid").value
+  let name = document.getElementById("name").value
+  let facult = document.getElementById("fc").value
+  let department = document.getElementById("dep").value
+  let semester = document.getElementById("sem").value
+  let shift = document.getElementById("shift").value
+  let Tell = document.getElementById("Tell").value
+  let adrss = document.getElementById("Adress").value
+
+  let table = document.getElementById("dsp")
+  let rows = table.insertRow()
+
+  rows.insertCell(0).textContent = id;
+  rows.insertCell(1).textContent = name;
+  rows.insertCell(2).textContent = facult;
+  rows.insertCell(3).textContent = department;
+  rows.insertCell(4).textContent = semester;
+  rows.insertCell(5).textContent = shift;
+  rows.insertCell(6).textContent = Tell;
+  rows.insertCell(7).textContent = adrss;
+
+  document.getElementById("register").reset()
+
+}

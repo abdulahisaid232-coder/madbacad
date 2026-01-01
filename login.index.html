@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Login</title>
+    <style>
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#cce3ff;
+            font-family:sans-serif;
+        }
+        .login-box{
+            background:white;
+            padding:30px;
+            width:350px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+        input{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+            border-radius:6px;
+            border:1px solid gray;
+        }
+        button{
+            width:100%;
+            padding:10px;
+            background:#007bff;
+            border:none;
+            color:white;
+            font-size:18px;
+            border-radius:6px;
+            margin-top:15px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>Library Login</h2>
+        <input type="text" id="user" placeholder="username">
+        <input type="password" id="pass" placeholder="password">
+
+        <button onclick="login()">Login</button>
+        <p id="msg" style="color:red; text-align:center;"></p>
+    </div>
+
+
+<script src="jav.js">
+    // function login(){
+    //     let user = document.getElementById("user").value;
+    //     let pass = document.getElementById("pass").value;
+
+    //     // username & password fudud (waad badali kartaa)
+    //     if(user === "admin" && pass === "1234"){
+    //         // markuu guuleysto → gal index.html
+    //         window.location.href = "dashboard";
+    //     }else{
+    //         document.getElementById("msg").innerHTML = "username OR password is wrong!"
+    //     }
+    // }
+</script>
+
+</body>
+</html>

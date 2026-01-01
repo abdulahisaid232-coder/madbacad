@@ -1,0 +1,195 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Registration</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: #f4f6f8;
+    }
+
+
+    .sidebar {
+      width: 220px;
+      background: #0d6efd;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar ul li {
+      margin: 15px 0;
+    }
+
+    .sidebar ul li a {
+      color: #fff;
+      text-decoration: none;
+      display: block;
+      padding: 10px;
+      border-radius: 6px;
+    }
+
+    .sidebar ul li a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+
+    .main {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #0d6efd;
+    }
+
+
+    form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    form input, form select, form button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    form button {
+      grid-column: span 2;
+      background: #0d6efd;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    form button:hover {
+      background: #0b5ed7;
+    }
+
+    /* ===== Table ===== */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table thead {
+      background: #0d6efd;
+      color: #fff;
+    }
+
+    table th, table td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+
+    table tbody tr:nth-child(even) {
+      background: #f2f2f2;
+    }
+
+  
+    @media (max-width: 768px) {
+      .sidebar {
+        display: none;
+      }
+
+      form {
+        grid-template-columns: 1fr;
+      }
+
+      form button {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>library</h2>
+    <ul>
+      <li><a href="Dashboard index.html">Dashboard</a></li>
+      <li><a href="index.html">members</a></li>
+      <li><a href="members. index.html">books</a></li>
+      <li><a href="borrow.index.html">borow</a></li>
+      <li><a href="login.index.html">Logout</a></li>
+    </ul>
+  </div>
+
+  
+  <div class="main">
+
+   
+    <div class="card">
+      <h3>book Registration Form</h3>
+      <form id="regis">
+  <input type="text" id="magac" placeholder="book Name" required>
+  <input type="text" id="age" placeholder="qoraaga" required>
+  <input type="text" id="phone" placeholder="quantaty" required>
+  <input type="text" id="adress" placeholder="shelf" required>
+ 
+
+  <button type="submit" id="btn">Register</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Name</th>
+      <th>qoraaga</th>
+      <th>quantaty</th> 
+      <th>shelf</th>
+
+    
+    </tr>
+  </thead>
+  <tbody id="dsp"></tbody>
+</table>
+    </div>
+
+  </div>
+
+
+
+
+
+
+  <script src="jav.js"></script>
+
+</body>
+</html>
